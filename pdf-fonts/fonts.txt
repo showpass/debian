@@ -1,0 +1,14 @@
+f8c4fbac80526fd543a7c2f30df6b994adad51bc8e8eb2e348a0c47adf234ba9 Lato-100.ttf https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30wWw.ttf
+28c4399152f47d2699fd28e8f4021cbd897a80b07d5a4b9c74edd96532e212a6 Lato-300.ttf https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USew8.ttf
+f43f1c7780d69792278f04b136c934a0298fc66f2e974bac13dd2e53adc52bde Lato-400.ttf https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHvxk.ttf
+02e8f4be57ddc47cb7882c41b60216b6085b1ceaf717514be2b88fa15396238d Lato-700.ttf https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVew8.ttf
+ffb6b758d6c841152486ad39614738eb495dfbf559491aad50ca43815d568ff4 Roboto-100.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbGmT.ttf
+396e242e054f351378358eca1302b6a1a34c8fc59a3d848c49deb49dc4a4ef87 Roboto-300.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabWmT.ttf
+dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b Roboto-400.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf
+4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f Roboto-500.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf
+35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190 Roboto-700.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf
+313e6c17b507473d4e36e78d554261b26fa8a44e504080c753b689193e07d52d Roboto-900.ttf https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtammT.ttf
+bcc3fb4eb91a943f48b7d8f37b0e9ff4c0a4d8237f8d53bcca591a97093fdeba NotoSansSC-100.ttf https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_EnYw.ttf
+13237852c9bb293ebfa7e6b9e5f1540ad3a4f00484955a1e74a395389063e7e6 NotoSansSC-300.ttf https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG4HFnYw.ttf
+450625c8d46ab3df97b7904ded955ec2746d17ec76740cb1e91d1ba63a0f89af NotoSansSC-400.ttf https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_FnYw.ttf
+0066a522a1ac007c1d72bc4fccb114f80ff7294641c78cead9715bd14d43b9ea NotoSansSC-700.ttf https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaGzjCnYw.ttf

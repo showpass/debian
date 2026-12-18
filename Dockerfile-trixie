@@ -1,0 +1,31 @@
+FROM python:3.12.16-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+
+RUN apt-get update && apt-get upgrade -y \
+    && apt-get install -y \
+        libcurl4-gnutls-dev librtmp-dev openssl git curl vim \
+        libgeos-dev libgdal-dev python3-gdal libgeoip-dev libmaxminddb0 libmaxminddb-dev mmdb-bin \
+        postgresql-client redis-tools python3-dev python3-pil python3-gevent \
+        libxslt1-dev libxml2-dev libffi-dev libcairo2 libcairo2-dev gpg wget \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir --upgrade pip \
+    && pip install --no-cache-dir uv==0.13.6
+
+ENV UV_HTTP_RETRIES=5
+
+# Keep the patched Qt renderer used by the current amd64 image.
+RUN set -eu; \
+    curl -fsSL --retry 3 -o /tmp/wkhtmltox.deb \
+        https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6.1-3/wkhtmltox_0.12.6.1-3.bookworm_amd64.deb; \
+    echo '98ba0d157b50d36f23bd0dedf4c0aa28c7b0c50fcdcdc54aa5b6bbba81a3941d  /tmp/wkhtmltox.deb' | sha256sum -c -; \
+    apt-get update; \
+    apt-get install -y /tmp/wkhtmltox.deb; \
+    rm -rf /var/lib/apt/lists/* /tmp/wkhtmltox.deb
+
+# Keep the PDF fonts private to wkhtmltopdf's @font-face rules.
+COPY pdf-fonts/ /opt/showpass/pdf-fonts/
+RUN set -eu; cd /opt/showpass/pdf-fonts; \
+    while read -r checksum filename url; do \
+        curl -fsSL --retry 3 "$url" -o "$filename"; \
+        echo "$checksum  $filename" | sha256sum -c -; \
+    done < fonts.txt
